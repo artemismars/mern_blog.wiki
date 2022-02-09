@@ -1,1 +1,1 @@
-sidebar sidebar sidebar
+웹디자이너 1명 프론트엔드 2명 백엔드 2명으로 구성된 심플 블로그 프로젝트
